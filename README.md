@@ -27,7 +27,7 @@ MCP server for [draft1.ai](https://draft1.ai) — generate and iterate on draw.i
 
 ```sh
 # once the package is published to npm:
-claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- npx -y draft1-mcp
+claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- npx -y github:abdelhadi-azouni/draft1-mcp
 
 # from a local checkout (this repo):
 npm install && npm run build

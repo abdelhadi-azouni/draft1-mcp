@@ -8,7 +8,7 @@ if (!apiKey) {
     [
       "draft1-mcp: the DRAFT1_API_KEY environment variable is not set.",
       "Create an API key at https://app.draft1.ai (account settings), then configure it, e.g.:",
-      "  claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- npx -y draft1-mcp",
+      "  claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- npx -y github:abdelhadi-azouni/draft1-mcp",
     ].join("\n"),
   );
   process.exit(1);
