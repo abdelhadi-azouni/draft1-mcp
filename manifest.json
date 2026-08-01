@@ -1,0 +1,38 @@
+{
+  "manifest_version": "0.2",
+  "name": "draft1-mcp",
+  "display_name": "Draft1 Diagrams",
+  "version": "0.1.0",
+  "description": "Generate and edit draw.io-style architecture diagrams with draft1.ai from prompts or code.",
+  "author": {
+    "name": "draft1.ai",
+    "url": "https://draft1.ai"
+  },
+  "license": "MIT",
+  "keywords": ["diagram", "drawio", "architecture", "terraform"],
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/index.js"],
+      "env": {
+        "DRAFT1_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Draft1 API key",
+      "description": "Create one at https://app.draft1.ai (account settings).",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.17.0"
+    }
+  }
+}
