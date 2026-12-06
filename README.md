@@ -1,5 +1,7 @@
 # draft1-mcp
 
+[![abdelhadi-azouni/draft1-mcp MCP server](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp)
+
 MCP server for [draft1.ai](https://draft1.ai) — generate and iterate on draw.io-style architecture diagrams from natural language or code (Terraform, docker-compose, Kubernetes, SQL, Mermaid, PlantUML) directly from Claude Code, Claude Desktop, Cursor, or any MCP client.
 
 ## Tools
@@ -26,7 +28,7 @@ MCP server for [draft1.ai](https://draft1.ai) — generate and iterate on draw.i
 ### Claude Code
 
 ```sh
-# once the package is published to npm:
+# run directly via GitHub (no local clone needed):
 claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- npx -y github:abdelhadi-azouni/draft1-mcp
 
 # from a local checkout (this repo):
@@ -45,7 +47,7 @@ Add to `claude_desktop_config.json` (macOS: `~/Library/Application Support/Claud
   "mcpServers": {
     "draft1": {
       "command": "npx",
-      "args": ["-y", "draft1-mcp"],
+      "args": ["-y", "github:abdelhadi-azouni/draft1-mcp"],
       "env": { "DRAFT1_API_KEY": "YOUR_KEY" }
     }
   }
@@ -65,7 +67,7 @@ Add to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` in your project:
   "mcpServers": {
     "draft1": {
       "command": "npx",
-      "args": ["-y", "draft1-mcp"],
+      "args": ["-y", "github:abdelhadi-azouni/draft1-mcp"],
       "env": { "DRAFT1_API_KEY": "YOUR_KEY" }
     }
   }
