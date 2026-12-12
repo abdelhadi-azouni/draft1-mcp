@@ -2,7 +2,10 @@
 
 [![abdelhadi-azouni/draft1-mcp MCP server](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp)
 
-MCP server for [draft1.ai](https://draft1.ai) — generate and iterate on draw.io-style architecture diagrams from natural language or code (Terraform, docker-compose, Kubernetes, SQL, Mermaid, PlantUML) directly from Claude Code, Claude Desktop, Cursor, or any MCP client.
+MCP server for [draft1.ai](https://www.draft1.ai) - describe any system, architecture, database (ER), network, or workflow in plain English (or optionally paste Terraform, docker-compose, Kubernetes YAML, SQL, Mermaid, or PlantUML) and get a clean, editable **draw.io** diagram plus structured technical documentation directly from Claude Code, Cursor, VS Code, Windsurf, or Claude Desktop.
+
+- **Live web demo (no signup):** https://app.draft1.ai/tryfree
+- **Pricing:** 3 free diagrams (no card). One-time credit packs from **$9** (10 diagrams) or **$19** (30 diagrams), or plans from **$9.92/mo** billed annually (use code `DEC2026` through Dec 31 for 30% off).
 
 ## Tools
 
@@ -36,7 +39,7 @@ npm install && npm run build
 claude mcp add draft1 --env DRAFT1_API_KEY=YOUR_KEY -- node /absolute/path/to/draft1-mcp/dist/index.js
 ```
 
-Then in Claude Code: "generate a diagram of my terraform in ./infra".
+Then in Claude Code: `"Draw an editable draw.io diagram of a 3-tier AWS web app with ALB, API cluster, Redis cache, and PostgreSQL RDS"` (or point it at your repo's Terraform, SQL, or Kubernetes files).
 
 ### Claude Desktop
 
@@ -73,6 +76,27 @@ Add to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` in your project:
   }
 }
 ```
+
+### VS Code (Copilot MCP)
+
+Add to `.vscode/mcp.json` in your workspace:
+
+```json
+{
+  "servers": {
+    "draft1": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github:abdelhadi-azouni/draft1-mcp"],
+      "env": { "DRAFT1_API_KEY": "YOUR_KEY" }
+    }
+  }
+}
+```
+
+### Windsurf
+
+Add to `~/.codeium/windsurf/mcp_config.json` using the same `mcpServers.draft1` block as Cursor above.
 
 ## Errors
 
