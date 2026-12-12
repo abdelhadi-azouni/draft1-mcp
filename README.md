@@ -1,5 +1,7 @@
 # draft1-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abdelhadi-azouni-draft1-mcp-846716d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abdelhadi-azouni-draft1-mcp-846716d7)
+
 [![abdelhadi-azouni/draft1-mcp MCP server](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp)
 
 MCP server for [draft1.ai](https://draft1.ai) — generate and iterate on draw.io-style architecture diagrams from natural language or code (Terraform, docker-compose, Kubernetes, SQL, Mermaid, PlantUML) directly from Claude Code, Claude Desktop, Cursor, or any MCP client.
