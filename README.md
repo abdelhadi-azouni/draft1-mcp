@@ -1,5 +1,7 @@
 # draft1-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abdelhadi-azouni-draft1-mcp-846716d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abdelhadi-azouni-draft1-mcp-846716d7)
+
 [![abdelhadi-azouni/draft1-mcp MCP server](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/abdelhadi-azouni/draft1-mcp)
 
 MCP server for [draft1.ai](https://www.draft1.ai) - describe any system, architecture, database (ER), network, or workflow in plain English (or optionally paste Terraform, docker-compose, Kubernetes YAML, SQL, Mermaid, or PlantUML) and get a clean, editable **draw.io** diagram plus structured technical documentation directly from Claude Code, Cursor, VS Code, Windsurf, or Claude Desktop.
